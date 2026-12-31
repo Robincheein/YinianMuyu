@@ -3,14 +3,12 @@
 用 JavaFX 做的透明桌面木鱼。平时安静待在桌角，敲一下会弹动，长按会冒出爱心。试试在左右两边交替敲四下，看看会游出什么。
 
 <p align="center">
-  <img src="assets/idle.png" width="235" alt="透明悬浮木鱼">
-  <img src="assets/flower.png" width="235" alt="点小芽种出一朵花">
   <img src="assets/koi.png" width="235" alt="双鱼游互动">
 </p>
 
 ## 直接打开
 
-[下载 Windows x64 版](https://github.com/Robincheein/YinianMuyu/releases/latest/download/YinianMuyu-Windows-x64.zip) · [查看发布记录](https://github.com/Robincheein/YinianMuyu/releases) · [彩蛋手册（含剧透）](彩蛋手册.md)
+[下载 Windows x64 版](https://github.com/Robincheein/YinianMuyu/releases/latest/download/YinianMuyu-Windows-x64.zip) · [查看发布记录](https://github.com/Robincheein/YinianMuyu/releases)
 
 解压完整的 ZIP 后，双击 `YinianMuyu/YinianMuyu.exe`。程序自带 Java 运行环境，移动时请保留整个文件夹。
 
@@ -45,8 +43,6 @@
 - 心愿便笺：在设置中保存最多 60 字的心愿。
 - 自在敲：108 次后解锁，0.5—5 秒一次。会积累计数，但不增加手动连击；重启后默认暂停。
 
-完整解锁数字放在 [彩蛋手册.md](彩蛋手册.md)，想留着惊喜可以晚点看。
-
 ## 存档
 
 默认位置：`%LOCALAPPDATA%\YinianMuyu\progress.properties`。敲击后约 0.7 秒保存，持续敲击时至少每 10 秒保存一次，正常退出时再次保存。设置、窗口位置和大小也会记住。今日次数按本机日期归零，累计次数保留。
@@ -55,7 +51,7 @@
 
 ## 编译源码
 
-使用 **JDK 25 + JavaFX SDK 25**。脚本会识别本机 `D:\ElseEnv\javafx-sdk-25`，也可以设置 `JAVAFX_HOME` 或传入 SDK 路径。
+使用 **JDK 25 + JavaFX SDK 25**。请设置 `JAVAFX_HOME`，或通过 `-JavaFxHome` 传入 JavaFX SDK 路径。
 
 ```powershell
 .\build.ps1 -Task Run -JavaFxHome 'D:\SDK\javafx-sdk-25'
@@ -63,7 +59,7 @@
 .\build.ps1 -Task Package -Destination '.\dist'
 ```
 
-双击 `启动开发版.cmd` 也可运行。Maven 可执行 `mvn javafx:run`，首次需要下载依赖；交付版使用本机 SDK 构建。
+也可以使用 Maven 执行 `mvn javafx:run`，首次运行需要下载依赖。
 
 测试覆盖计数、解锁边界、不重复语录、日期切换、存档、异常配置和保存失败。UI 检查使用独立空目录运行：
 

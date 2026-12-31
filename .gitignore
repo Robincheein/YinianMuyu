@@ -9,3 +9,14 @@
 progress*.properties
 instance.lock
 /.env
+/*.md
+!/README.md
+/启动开发版.cmd
+/assets/*.png
+!/assets/koi.png
+/work/
+*.zip
+*.exe
+*.jar
+*.dll
+*.tmp
