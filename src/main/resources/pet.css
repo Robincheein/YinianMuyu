@@ -1,0 +1,19 @@
+.root { -fx-font-family: "Microsoft YaHei", "Segoe UI"; -fx-font-size: 15px; -fx-accent: #667b69; -fx-focus-color: #82927d; -fx-faint-focus-color: #82927d22; }
+.drawer { -fx-background-color: #fafafa; }
+.drawer-stats { -fx-text-fill: #575757; -fx-line-spacing: 5; }
+.drawer .scroll-pane, .drawer .scroll-pane > .viewport { -fx-background-color: #fafafa; }
+.drawer .tab-pane > .tab-header-area > .tab-header-background { -fx-background-color: #eeeeee; }
+.drawer .tab-pane > .tab-header-area { -fx-padding: 3 16 0 16; }
+.drawer .tab { -fx-padding: 7 15; -fx-background-insets: 0; -fx-background-radius: 0; }
+.drawer .tab:selected { -fx-background-color: #fafafa; }
+.drawer .tab .focus-indicator { -fx-border-width: 0; }
+.drawer .button { -fx-cursor: hand; -fx-padding: 6 13; }
+.drawer .separator .line { -fx-border-color: #e4e4e4; -fx-border-width: 0.5 0 0 0; }
+.context-menu { -fx-background-color: #fcfcfc; -fx-padding: 5; -fx-background-radius: 4; -fx-border-color: #ccc; -fx-border-radius: 4; }
+.menu-item { -fx-padding: 7 16; }
+.menu-item:focused { -fx-background-color: #e8eee8; }
+.menu-item:focused .label { -fx-text-fill: #29362c; }
+.tooltip { -fx-font-size: 15px; -fx-background-color: #fffef3; -fx-text-fill: #504638; -fx-border-color: #a79b87; -fx-background-radius: 3; -fx-border-radius: 3; -fx-line-spacing: 4; }
+.menu-item .label { -fx-font-size: 15px; }
+.bubble { -fx-background-color: #fffaf0; -fx-background-radius: 16; -fx-border-radius: 16; -fx-border-width: 1.6; -fx-border-color: #513321; -fx-padding: 7 12; -fx-text-fill: #402618; -fx-font-size: 16px; -fx-line-spacing: 2; }
+.drawer .hint { -fx-text-fill: #666; -fx-font-size: 14px; }
